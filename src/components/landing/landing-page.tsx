@@ -68,7 +68,6 @@ const recommendations = [
 const productHighlights = [
   { title: "Pulsa & Paket Data", text: "Telkomsel dan produk data operator lain", logos: [brandLogos.telkomsel], tone: "from-[#fff2f2] to-[#ffe1c7]" },
   { title: "PLN & Tagihan Rumah", text: "Token listrik, PLN, BPJS, dan tagihan rutin", logos: [brandLogos.pln, brandLogos.bpjs], tone: "from-[#fff6cd] to-[#dff7ff]" },
-  { title: "E-Wallet & Pembayaran", text: "DANA, GoPay, ShopeePay, dan dompet digital", logos: [brandLogos.dana, brandLogos.gopay, brandLogos.shopee], tone: "from-[#e7f5ff] to-[#fff0e8]" },
   { title: "Voucher Makanan", text: "Voucher resto, cafe, minuman, dan paket hemat", logos: [brandLogos.kfc], tone: "from-[#fff1f2] to-[#f8fafc]" }
 ];
 
