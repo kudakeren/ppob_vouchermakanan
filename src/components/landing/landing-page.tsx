@@ -26,7 +26,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { serviceLinks } from "@/lib/catalog";
 import { formatRupiah } from "@/lib/utils";
 
-const heroBackground = "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1800&q=80";
+const heroBackground = "https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=1800&q=80";
 
 const brandLogos = {
   dana: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Logo_dana_blue.svg",
@@ -50,8 +50,8 @@ const quickTabs = [
 
 const promos = [
   { title: "Cashback tagihan bulanan", text: "PLN, PDAM, BPJS, dan internet rumah", image: heroBackground, position: "bg-[58%_52%]" },
-  { title: "Voucher makan favorit", text: "Diskon resto, coffee shop, dan paket hemat", image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80", position: "bg-[50%_54%]" },
-  { title: "Top up e-wallet instan", text: "GoPay, OVO, DANA, ShopeePay", image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80", position: "bg-[58%_50%]" }
+  { title: "Voucher makan favorit", text: "Diskon resto, coffee shop, dan paket hemat", image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80", position: "bg-[50%_54%]" },
+  { title: "Top up e-wallet instan", text: "GoPay, OVO, DANA, ShopeePay", image: "https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?auto=format&fit=crop&w=900&q=80", position: "bg-[58%_50%]" }
 ];
 
 const recommendations = [
@@ -325,7 +325,7 @@ export function LandingPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="overflow-hidden rounded-[32px] border-0 bg-cover bg-[52%_50%] shadow-sm" style={{ backgroundImage: "url(https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80)" }}>
+          <Card className="overflow-hidden rounded-[32px] border-0 bg-cover bg-[52%_50%] shadow-sm" style={{ backgroundImage: "url(https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80)" }}>
             <CardContent className="relative min-h-80 p-6">
               <div className="absolute inset-0 bg-slate-950/72" />
               <div className="relative flex h-full min-h-68 flex-col justify-end text-white">
